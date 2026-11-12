@@ -1,0 +1,114 @@
+<?xml version="1.0" encoding="utf-8"?>
+<GridLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:columnCount="2"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_columnSpan="2"
+        android:layout_gravity="center"
+        android:paddingBottom="16dp"
+        android:text="Менеджмент отеля"
+        android:textSize="22sp"
+        android:textStyle="bold"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="6dp"
+        android:text="Номер комнаты:"/>
+
+    <EditText
+        android:id="@+id/etRoomNumber"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:hint="Например, 305"
+        android:inputType="number"
+        android:padding="6dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="6dp"
+        android:text="Этаж:"/>
+
+    <EditText
+        android:id="@+id/etFloor"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:hint="Например, 3"
+        android:inputType="number"
+        android:padding="6dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:padding="6dp"
+        android:text="Цена за сутки:"/>
+
+    <EditText
+        android:id="@+id/etPrice"
+        android:layout_width="200dp"
+        android:layout_height="wrap_content"
+        android:hint="Например, 4500"
+        android:inputType="numberDecimal"
+        android:padding="6dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_columnSpan="2"
+        android:paddingTop="12dp"
+        android:paddingBottom="4dp"
+        android:text="Тип номера:"/>
+
+    <RadioGroup
+        android:id="@+id/rgRoomType"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_columnSpan="2"
+        android:orientation="vertical">
+
+        <RadioButton
+            android:id="@+id/rbEconomy"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:checked="true"
+            android:text="Эконом"/>
+
+        <RadioButton
+            android:id="@+id/rbStandard"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Стандарт"/>
+
+        <RadioButton
+            android:id="@+id/rbLux"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Люкс"/>
+
+    </RadioGroup>
+
+    <Button
+        android:id="@+id/btnAdd"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_columnSpan="2"
+        android:layout_gravity="fill_horizontal"
+        android:layout_marginTop="12dp"
+        android:text="Добавить номер"/>
+
+    <TextView
+        android:id="@+id/tvResult"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_columnSpan="2"
+        android:paddingTop="16dp"
+        android:text="Информация о номерах появится здесь..."
+        android:textSize="15sp"/>
+
+</GridLayout>
