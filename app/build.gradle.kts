@@ -5,7 +5,7 @@ plugins {
 android {
     namespace = "com.example.lab4"
     compileSdk {
-        version = release(37) {
+        version = release(36) {
             minorApiLevel = 1
         }
     }

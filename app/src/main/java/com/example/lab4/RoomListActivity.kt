@@ -1,6 +1,5 @@
 package com.example.lab4
 
-import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
 import android.widget.ArrayAdapter
@@ -9,6 +8,7 @@ import android.widget.ListView
 import android.widget.TextView
 import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
+import androidx.activity.OnBackPressedCallback
 
 class RoomListActivity : AppCompatActivity() {
 
@@ -50,6 +50,12 @@ class RoomListActivity : AppCompatActivity() {
         }
 
         btnBack.setOnClickListener { finishWithResult() }
+
+        onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
+            override fun handleOnBackPressed() {
+                finishWithResult()
+            }
+        })
     }
 
     private fun confirmDelete(roomNumber: String) {
@@ -75,7 +81,7 @@ class RoomListActivity : AppCompatActivity() {
 
         val displayStrings = rooms.map {
             val status = if (it.isBooked) "Забронирован" else "Свободен"
-            "Номер ${it.number} | Этаж ${it.floor} | ${it.type} | ${it.price} ${HotelManager.currency} | $status"
+            "Номер ${it.number}  Этаж ${it.floor}  ${it.type}  ${it.price} ${HotelManager.currency}  $status"
         }
 
         lvRooms.adapter = ArrayAdapter(this, android.R.layout.simple_list_item_1, displayStrings)
@@ -85,12 +91,7 @@ class RoomListActivity : AppCompatActivity() {
         val resultIntent = Intent().apply {
             putExtra("extra_rooms_changed", roomsChanged)
         }
-        setResult(Activity.RESULT_OK, resultIntent)
+        setResult(RESULT_OK, resultIntent)
         finish()
-    }
-
-    override fun onBackPressed() {
-        finishWithResult()
-        super.onBackPressed()
     }
 }

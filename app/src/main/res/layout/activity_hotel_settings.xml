@@ -26,8 +26,8 @@
             android:id="@+id/etHotelName"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:hint="Например, Гранд Отель"
-            android:inputType="textPersonName|textCapWords"
+            android:hint="Например, Grand Hotel"
+            android:inputType="text"
             android:padding="6dp"/>
 
         <TextView

@@ -16,7 +16,7 @@
             android:layout_width="match_parent"
             android:layout_height="?attr/actionBarSize"
             android:background="#7B50A4"
-            app:titleTextColor="@color/black" />
+            app:titleTextColor="@color/white" />
 
         <GridLayout
             android:layout_width="match_parent"
@@ -111,7 +111,6 @@
                 android:layout_marginTop="12dp"
                 android:text="Добавить номер"/>
 
-            <!-- Свободные номера -->
             <TextView
                 android:id="@+id/tvTransferredData"
                 android:layout_width="match_parent"

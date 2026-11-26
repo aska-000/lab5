@@ -1,6 +1,5 @@
 package com.example.lab4
 
-import android.app.Activity
 import android.content.Intent
 import android.os.Bundle
 import android.widget.Button
@@ -59,7 +58,7 @@ class HotelSettingsActivity : AppCompatActivity() {
                 putExtra("extra_max_floor", HotelManager.maxFloor)
                 putExtra("extra_currency", HotelManager.currency)
             }
-            setResult(Activity.RESULT_OK, resultIntent)
+            setResult(RESULT_OK, resultIntent)
             finish()
         }
 
@@ -72,7 +71,7 @@ class HotelSettingsActivity : AppCompatActivity() {
                     val resultIntent = Intent().apply {
                         putExtra("extra_cleared", true)
                     }
-                    setResult(Activity.RESULT_OK, resultIntent)
+                    setResult(RESULT_OK, resultIntent)
                     finish()
                 }
                 .setNegativeButton("Отмена", null)
@@ -80,7 +79,7 @@ class HotelSettingsActivity : AppCompatActivity() {
         }
 
         btnBack.setOnClickListener {
-            setResult(Activity.RESULT_CANCELED)
+            setResult(RESULT_CANCELED)
             finish()
         }
     }
