@@ -14,7 +14,6 @@
         android:textStyle="bold"
         android:paddingBottom="12dp"/>
 
-    <!-- Замена ListView на RecyclerView -->
     <androidx.recyclerview.widget.RecyclerView
         android:id="@+id/rvRooms"
         android:layout_width="match_parent"

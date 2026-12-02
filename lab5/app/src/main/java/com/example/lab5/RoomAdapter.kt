@@ -18,8 +18,7 @@ class RoomAdapter(
     }
 
     override fun onCreateViewHolder(parent: ViewGroup, viewType: Int): RoomViewHolder {
-        val view = LayoutInflater.from(parent.context)
-            .inflate(R.layout.item_room, parent, false)
+        val view = LayoutInflater.from(parent.context).inflate(R.layout.item_room, parent, false)
         return RoomViewHolder(view)
     }
 

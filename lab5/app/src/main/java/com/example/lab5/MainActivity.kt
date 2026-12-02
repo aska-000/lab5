@@ -1,5 +1,6 @@
 package com.example.lab5
 
+import android.annotation.SuppressLint
 import android.content.Intent
 import android.os.Bundle
 import android.view.GestureDetector
@@ -67,6 +68,7 @@ class MainActivity : AppCompatActivity() {
         }
     }
 
+
     override fun onCreate(savedInstanceState: Bundle?) {
         super.onCreate(savedInstanceState)
         setContentView(R.layout.activity_main)
@@ -108,7 +110,7 @@ class MainActivity : AppCompatActivity() {
                 }
             }
             drawerLayout.closeDrawer(GravityCompat.START)
-            true
+            false
         }
 
         gestureDetector = GestureDetector(this, object : GestureDetector.SimpleOnGestureListener() {
@@ -121,7 +123,7 @@ class MainActivity : AppCompatActivity() {
             }
         })
 
-        findViewById<View>(R.id.drawerLayout).setOnTouchListener { _, event ->
+        findViewById<View>(R.id.gridLayout).setOnTouchListener { _, event ->
             gestureDetector.onTouchEvent(event)
             false
         }
